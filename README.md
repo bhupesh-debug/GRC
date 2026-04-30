@@ -226,6 +226,6 @@ connector.push_risk_scores(scores)
 
 ## About
 
-Built by **Bhupesh Chandra Dimri** — Senior Finance Professional with 11+ years across FP&A, brokerage operations, fund accounting, and commercial lending. M.S. Accounting Analytics & Data Technology, Pace University (Dec 2025). Active CPA candidate.
+Built by **Bhupesh Chandra Dimri** — Senior Finance Professional with years across FP&A, brokerage operations, fund accounting, and commercial lending. M.S. Accounting Analytics & Data Technology, Pace University (Dec 2025). Active CPA candidate.
 
 [LinkedIn](https://linkedin.com/in/bhupeshdimri) · [GitHub](https://github.com/bhupesh-debug)
