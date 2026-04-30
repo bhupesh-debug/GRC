@@ -1,0 +1,40 @@
+# GRC Control ML — gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Data (keep sample CSV, ignore large datasets)
+data/*.csv
+!data/sample_sox_controls.csv
+
+# Model artifacts
+mlflow/experiments/*.pkl
+mlflow/experiments/*.json
+mlflow/mlruns/
+
+# Reports
+reports/
+
+# Logs
+logs/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
